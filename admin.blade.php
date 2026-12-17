@@ -46,4 +46,18 @@
                     </a>
                 </nav>
             </div>
+            <div class="p-5 border-t border-slate-800 space-y-2 text-sm">
+                <a href="{{ route('ads.index') }}"
+                   class="block rounded-lg px-3 py-2 text-slate-300 hover:bg-slate-800 hover:text-white">
+                    &larr; View Public Site
+                </a>
+                <form method="POST" action="{{ route('logout') }}">
+                    @csrf
+                    <button type="submit"
+                            class="w-full text-left rounded-lg px-3 py-2 text-rose-300 hover:bg-slate-800 hover:text-rose-200">
+                        Log Out
+                    </button>
+                </form>
+            </div>
+        </aside>
 </html>
