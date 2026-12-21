@@ -8,3 +8,14 @@
         + New Category
     </a>
 </div>
+
+<div class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+    <table class="min-w-full divide-y divide-slate-200 text-sm">
+        <thead class="bg-slate-50 text-left text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <tr>
+                <th class="px-4 py-3">Category</th>
+                <th class="px-4 py-3">Key Points</th>
+                <th class="px-4 py-3">Ads</th>
+                <th class="px-4 py-3 text-right">Actions</th>
+            </tr>
+        </thead>
