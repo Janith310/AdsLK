@@ -54,10 +54,18 @@
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
                     <button type="submit"
-                            class="w-full text-left rounded-lg px-3 py-2 text-rose-300 hover:bg-slate-800 hover:text-rose-200">
+                            class="w-full text-left rounded-lg px-3 py-2 text-rose-300 hover!bg-slate-800 hover:text-rose-200">
                         Log Out
                     </button>
                 </form>
             </div>
         </aside>
+        
+        <main class="flex-1 p-6 lg:p-8">
+            <div class="max-w-6xl mx-auto">
+                @yield('content')
+            </div>
+        </main>
+    </div>
+</body>
 </html>
