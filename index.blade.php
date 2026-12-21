@@ -19,3 +19,19 @@
                 <th class="px-4 py-3 text-right">Actions</th>
             </tr>
         </thead>
+        <tbody class="divide-y divide-slate-100">
+            @forelse($categories as $category)
+                <tr>
+                    <td class="px-4 py-3 align-top">
+                        <div class="font-semibold text-slate-900">{{ $category->name }}</div>
+                        <div class="text-xs text-slate-400">/{{ $category->slug }}</div>
+                    </td>
+                    <td class="px-4 py-3 align-top">
+                        <div class="flex flex-wrap gap-1.5">
+                            @foreach($category->key_points ?? [] as $point)
+                                <span class="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
+                                    {{ $point }}
+                                </span>
+                            @endforeach
+                        </div>
+                    </td>
