@@ -35,3 +35,25 @@
                             @endforeach
                         </div>
                     </td>
+                    <td class="px-4 py-3 align-top text-slate-700 font-medium">
+                        {{ $category->ads_count }}
+                    </td>
+                    <td class="px-4 py-3 align-top text-right whitespace-nowrap">
+                        <div class="inline-flex items-center gap-2">
+                            <a href="{{ route('admin.categories.edit', $category) }}"
+                               class="rounded-lg border border-slate-300 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50">
+                                Edit
+                            </a>
+                            <form method="POST"
+                                  action="{{ route('admin.categories.destroy', $category) }}"
+                                  onsubmit="return confirm('Delete category \'{{ $category->name }}\'?');">
+                                @csrf
+                                @method('DELETE')
+                                <button type="submit"
+                                        class="rounded-lg bg-rose-600 px-3 py-1 text-xs font-medium text-white hover:bg-rose-500">
+                                    Delete
+                                </button>
+                            </form>
+                        </div>
+                    </td>
+                </tr>
