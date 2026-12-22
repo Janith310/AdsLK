@@ -57,3 +57,13 @@
                         </div>
                     </td>
                 </tr>
+                @empty
+                <tr>
+                    <td colspan="4" class="px-4 py-8 text-center text-slate-500">
+                        No categories yet. Create your first category to enable guided key points.
+                    </td>
+                </tr>
+            @endforelse
+        </tbody>
+    </table>
+</div>
